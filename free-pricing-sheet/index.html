@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The free pricing sheet - Routepaper</title>
+<meta name="description" content="The free cleaning pricing sheet: one page that takes a house from rooms, to hours, to the hourly floor, to the price you send. Free, with January pricing tips.">
+<meta name="color-scheme" content="light">
+<!-- MailerLite Universal: the only external script on this page. This page exists to host it; the calculator page loads nothing. -->
+<script>
+    (function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[])
+    .push(arguments);},l=d.createElement(e),l.async=1,l.src=u,
+    n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})
+    (window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');
+    ml('account', '2894473');
+</script>
+<!-- End MailerLite Universal -->
+<style>
+  :root{
+    --cream:#FAF5EA; --card:#FFFDF7; --green:#17392C; --green2:#2B5546;
+    --clay:#B4562F; --ink:#1F2C26; --muted:#5E6B62; --line:#E4DBC6;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;background:var(--cream);color:var(--ink);
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:620px;margin:0 auto;padding:34px 20px 60px}
+  .brand{font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:var(--clay);margin:0}
+  h1{
+    font-family:Georgia,"Iowan Old Style","Palatino Linotype","Times New Roman",serif;
+    font-weight:400;font-size:clamp(30px,7vw,42px);line-height:1.06;letter-spacing:-.012em;
+    margin:14px 0 0;color:var(--green);
+  }
+  .lede{margin:14px 0 0;font-size:18px;color:var(--ink)}
+  .promise{margin:12px 0 0;font-size:15px;color:var(--muted)}
+  .formbox{
+    margin-top:24px;background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:20px 18px;min-height:150px;
+  }
+  /* The form brings its own heading and description; the page already says the same words. */
+  .ml-embedded .ml-form-embedContent{display:none}
+  .ml-embedded .ml-form-embedContainer,
+  .ml-embedded .ml-form-embedWrapper{background:transparent !important;box-shadow:none !important;border-radius:0 !important}
+  .ml-embedded .ml-form-embedBody{padding:0 !important}
+  .fallback{font-size:14px;color:var(--muted);margin:0}
+  .fallback a{color:var(--green2)}
+  .quiet{margin:26px 0 0;padding-top:18px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+  .quiet p{margin:0 0 8px}
+  .quiet a{color:var(--green2)}
+  footer{margin-top:26px;font-size:12.5px;color:var(--muted)}
+  footer a{color:var(--green2)}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <p class="brand">Routepaper</p>
+  <h1>The free pricing sheet</h1>
+  <p class="lede">One page that takes a house from rooms, to hours, to the hourly floor, to the price you send. Free.</p>
+  <p class="promise">I'll email you that sheet, the other free files, and January pricing tips for cleaning businesses. No spam, unsubscribe anytime.</p>
+
+  <div class="formbox">
+    <div class="ml-embedded" data-form="xnMMAm"></div>
+    <p class="fallback" id="fallback" hidden>If the form does not appear, the files are free on their own: <a href="https://albertadam.gumroad.com/l/pricing-sheet">the pricing sheet on Gumroad</a>.</p>
+  </div>
+
+  <div class="quiet">
+    <p>The free calculator, for a real job: <a href="https://routepaper.github.io/">am I undercharging? cleaning margin checker</a></p>
+    <p>Or the whole pricing system: <a href="https://albertadam.gumroad.com/l/cleaning-quote-kit">the Cleaning Quote Kit, $19</a></p>
+  </div>
+
+  <footer>
+    <p>Routepaper. The sheet is free, and it stays free.</p>
+  </footer>
+
+</main>
+
+<script>
+  // If MailerLite never renders the form, show the plain link instead of an empty box.
+  setTimeout(function () {
+    var box = document.querySelector('.formbox');
+    if (!box) return;
+    var form = box.querySelector('form');
+    if (!form) { var f = document.getElementById('fallback'); if (f) f.hidden = false; }
+  }, 6000);
+</script>
+</body>
+</html>
