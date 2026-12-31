@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Start here - Routepaper</title>
+<meta name="description" content="Four steps for pricing cleaning work: what your time is worth, what cleaners actually charge, the free files, and the Cleaning Quote Kit.">
+<meta name="color-scheme" content="light">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Start here - Routepaper">
+<meta property="og:description" content="Four steps for pricing cleaning work: what your time is worth, what cleaners actually charge, the free files, and the Cleaning Quote Kit.">
+<!--
+  Routepaper - start here
+  One file. No frameworks, no fonts, no images, no scripts, no analytics,
+  no cookies, no network requests of any kind.
+-->
+<style>
+  :root{
+    --cream:#FAF5EA; --cream2:#F4EDDD; --card:#FFFDF7;
+    --green:#17392C; --green2:#2B5546;
+    --clay:#B4562F; --clay2:#98451F; --claywash:#F2DFD3;
+    --ink:#1F2C26; --muted:#5E6B62; --line:#E4DBC6;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;background:var(--cream);color:var(--ink);
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:700px;margin:0 auto;padding:26px 18px 56px}
+  .brand{font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:var(--clay);margin:0}
+  h1{
+    font-family:Georgia,"Iowan Old Style","Palatino Linotype","Times New Roman",serif;
+    font-weight:400;font-size:clamp(31px,7.2vw,44px);line-height:1.04;letter-spacing:-.012em;
+    margin:12px 0 0;color:var(--green);
+  }
+  .sub{margin:10px 0 0;color:var(--muted);font-size:15.5px}
+  ol.steps{list-style:none;margin:30px 0 0;padding:0;counter-reset:s}
+  ol.steps li{
+    counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:18px 20px 18px 58px;position:relative;margin:0 0 14px;
+  }
+  ol.steps li::before{
+    content:counter(s);position:absolute;left:20px;top:16px;
+    font-family:Georgia,"Iowan Old Style","Palatino Linotype",serif;
+    font-size:26px;line-height:1;color:var(--clay);
+  }
+  .step{display:block;font-size:17px;color:var(--ink);margin:0}
+  .step b{font-weight:650;color:var(--green)}
+  a.go{
+    display:inline-block;margin-top:10px;font-weight:700;color:var(--green);
+    text-decoration:none;border-bottom:2px solid var(--clay);padding-bottom:1px;
+  }
+  a.go:hover{color:var(--clay2)}
+  .note{display:block;margin:9px 0 0;font-size:14.5px;color:var(--muted);line-height:1.5}
+  .foot{margin:26px 0 0;padding-top:18px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+  @media (max-width:480px){
+    .wrap{padding:22px 14px 48px}
+    ol.steps li{padding:16px 16px 16px 50px}
+    ol.steps li::before{left:16px;top:14px;font-size:23px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="brand">Routepaper</p>
+  <h1>Start here</h1>
+  <p class="sub">Four steps, in this order.</p>
+
+  <ol class="steps">
+    <li>
+      <span class="step">Find out what your time is worth. Put a real job you are about to quote into the margin calculator and see the floor price under it, the profit, and what you are really earning an hour.</span>
+      <a class="go" href="https://routepaper.github.io/">Open the margin calculator</a>
+    </li>
+    <li>
+      <span class="step">See what cleaners actually charge in your city, before you say a number.</span>
+      <a class="go" href="https://routepaper.github.io/cleaning-prices/">Read the cleaning prices</a>
+      <span class="note">99 published prices from 94 cleaning companies in 22 cities, each read off the company's own site on 31 December 2026.</span>
+    </li>
+    <li>
+      <span class="step">Get the free pricing sheet, and the other free files that go with it.</span>
+      <a class="go" href="https://routepaper.github.io/free-pricing-sheet/">The free pricing sheet</a>
+    </li>
+    <li>
+      <span class="step">If you want the whole system, the Cleaning Quote Kit is <b>$5</b> for the first ten buyers, until 5 January.</span>
+      <a class="go" href="https://albertadam.gumroad.com/l/cleaning-quote-kit">The Cleaning Quote Kit</a>
+      <span class="note">The pricing and margin workbook, a one-page quote template, the service agreement, the client intake form, the recurring schedule and a 14-page field guide, with a 30-day refund if it does not help you price a house.</span>
+    </li>
+  </ol>
+
+  <p class="foot">Routepaper.</p>
+</div>
+</body>
+</html>
